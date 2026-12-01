@@ -37,7 +37,7 @@ jobs:
         with:
           build-root-directory: src
 
-      - name: Build APK (github flavor: no update checks)
+      - name: Build APK
         working-directory: src
         run: ./gradlew assembleGithubProdDebug --no-daemon --stacktrace
 
