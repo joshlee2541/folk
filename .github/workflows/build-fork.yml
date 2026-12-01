@@ -39,7 +39,7 @@ jobs:
 
       - name: Build APK
         working-directory: src
-        run: ./gradlew assembleGithubProdDebug --no-daemon --stacktrace
+        run: ./gradlew assemblePlayProdDebug --no-daemon --stacktrace
 
       - name: Collect APKs
         run: |
